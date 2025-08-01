@@ -1,0 +1,33 @@
+﻿<Window x:Class="MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ExcelPopulator"
+        mc:Ignorable="d"
+        Title="Excel Populator" Height="350" Width="600">
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Button Grid.Row="0" Grid.Column="0" Content="Select Master File..." Click="SelectMasterFile_Click" Padding="10,5"/>
+        <TextBlock x:Name="MasterFileText" Grid.Row="0" Grid.Column="1" Text="No file selected." VerticalAlignment="Center" Margin="10,0" TextWrapping="Wrap"/>
+
+        <Button Grid.Row="1" Grid.Column="0" Content="Select Source Files..." Click="SelectSourceFiles_Click" Padding="10,5" Margin="0,10,0,0"/>
+        <TextBlock x:Name="SourceFilesText" Grid.Row="1" Grid.Column="1" Text="No files selected." VerticalAlignment="Center" Margin="10,10,0,0" TextWrapping="Wrap"/>
+
+        <Button x:Name="PopulateButton" Grid.Row="3" Grid.ColumnSpan="2" Content="Populate Data" Click="PopulateData_Click" Padding="10" FontWeight="Bold" Background="#4CAF50" Foreground="White" IsEnabled="False"/>
+        
+        <TextBlock x:Name="StatusText" Grid.Row="4" Grid.ColumnSpan="2" Text="Ready." Margin="0,10,0,0" HorizontalAlignment="Center"/>
+
+    </Grid>
+</Window>

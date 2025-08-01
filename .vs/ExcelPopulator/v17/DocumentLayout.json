@@ -1,0 +1,67 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jmsyam\\source\\repos\\ExcelPopulator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{952BC715-EABE-4FB5-832D-CA822FE0578C}|ExcelPopulator\\ExcelPopulator.vbproj|c:\\users\\jmsyam\\source\\repos\\excelpopulator\\excelpopulator\\mainwindow.xaml.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{952BC715-EABE-4FB5-832D-CA822FE0578C}|ExcelPopulator\\ExcelPopulator.vbproj|solutionrelative:excelpopulator\\mainwindow.xaml.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{952BC715-EABE-4FB5-832D-CA822FE0578C}|ExcelPopulator\\ExcelPopulator.vbproj|c:\\users\\jmsyam\\source\\repos\\excelpopulator\\excelpopulator\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{952BC715-EABE-4FB5-832D-CA822FE0578C}|ExcelPopulator\\ExcelPopulator.vbproj|solutionrelative:excelpopulator\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{952BC715-EABE-4FB5-832D-CA822FE0578C}|ExcelPopulator\\ExcelPopulator.vbproj|c:\\users\\jmsyam\\source\\repos\\excelpopulator\\excelpopulator\\progresswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{952BC715-EABE-4FB5-832D-CA822FE0578C}|ExcelPopulator\\ExcelPopulator.vbproj|solutionrelative:excelpopulator\\progresswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProgressWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\jmsyam\\source\\repos\\ExcelPopulator\\ExcelPopulator\\ProgressWindow.xaml",
+              "RelativeDocumentMoniker": "ExcelPopulator\\ProgressWindow.xaml",
+              "ToolTip": "C:\\Users\\jmsyam\\source\\repos\\ExcelPopulator\\ExcelPopulator\\ProgressWindow.xaml",
+              "RelativeToolTip": "ExcelPopulator\\ProgressWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-07-31T01:35:53.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\jmsyam\\source\\repos\\ExcelPopulator\\ExcelPopulator\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ExcelPopulator\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\jmsyam\\source\\repos\\ExcelPopulator\\ExcelPopulator\\MainWindow.xaml",
+              "RelativeToolTip": "ExcelPopulator\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-07-31T00:36:52.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.vb",
+              "DocumentMoniker": "C:\\Users\\jmsyam\\source\\repos\\ExcelPopulator\\ExcelPopulator\\MainWindow.xaml.vb",
+              "RelativeDocumentMoniker": "ExcelPopulator\\MainWindow.xaml.vb",
+              "ToolTip": "C:\\Users\\jmsyam\\source\\repos\\ExcelPopulator\\ExcelPopulator\\MainWindow.xaml.vb",
+              "RelativeToolTip": "ExcelPopulator\\MainWindow.xaml.vb",
+              "ViewState": "AgIAAL8AAAAAAAAAAAAuwIMAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-07-31T00:36:49.423Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
